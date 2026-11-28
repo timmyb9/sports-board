@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T19:36:57+00:00",
+ "updated": "2026-11-28T18:23:03+00:00",
  "teams": [
   {
    "key": "KC",
@@ -77,48 +77,28 @@
    "id": "11",
    "name": "Devils",
    "full": "New Jersey Devils",
-   "record": "17-8-0",
+   "record": "18-8-0",
    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
    "color": "#c8102e",
    "games": [
     {
-     "id": "401892788",
-     "date": "2026-11-26T00:00Z",
-     "state": "post",
-     "detail": "Final/SO",
-     "away": {
-      "id": "11",
-      "abbr": "NJ",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-      "score": 3,
-      "winner": true
-     },
-     "home": {
-      "id": "29",
-      "abbr": "CBJ",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cbj.png",
-      "score": 2,
-      "winner": false
-     }
-    },
-    {
      "id": "401892796",
      "date": "2026-11-27T18:00Z",
-     "state": "in",
-     "detail": "1:04 - 2nd",
+     "state": "post",
+     "detail": "Final",
      "away": {
       "id": "3",
       "abbr": "CGY",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/cgy.png",
-      "score": null,
+      "score": 3,
       "winner": false
      },
      "home": {
       "id": "11",
       "abbr": "NJ",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-      "score": null,
-      "winner": false
+      "score": 5,
+      "winner": true
      }
     },
     {
@@ -130,6 +110,26 @@
       "id": "28",
       "abbr": "WPG",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/wpg.png",
+      "score": null,
+      "winner": false
+     },
+     "home": {
+      "id": "11",
+      "abbr": "NJ",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
+      "score": null,
+      "winner": false
+     }
+    },
+    {
+     "id": "401892832",
+     "date": "2026-12-02T00:30Z",
+     "state": "pre",
+     "detail": "12/1 - 7:30 PM EST",
+     "away": {
+      "id": "18",
+      "abbr": "SJ",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/sj.png",
       "score": null,
       "winner": false
      },
