@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:58:53+00:00",
+ "updated": "2026-12-08T22:02:03+00:00",
  "teams": [
   {
    "key": "KC",
@@ -77,47 +77,27 @@
    "id": "11",
    "name": "Devils",
    "full": "New Jersey Devils",
-   "record": "22-8-0",
+   "record": "23-8-0",
    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
    "color": "#c8102e",
    "games": [
     {
-     "id": "401892862",
-     "date": "2026-12-05T20:00Z",
+     "id": "401892879",
+     "date": "2026-12-08T00:00Z",
      "state": "post",
      "detail": "Final",
      "away": {
       "id": "11",
       "abbr": "NJ",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-      "score": 7,
+      "score": 9,
       "winner": true
-     },
-     "home": {
-      "id": "16",
-      "abbr": "PIT",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/pit.png",
-      "score": 4,
-      "winner": false
-     }
-    },
-    {
-     "id": "401892879",
-     "date": "2026-12-08T00:00Z",
-     "state": "pre",
-     "detail": "12/7 - 7:00 PM EST",
-     "away": {
-      "id": "11",
-      "abbr": "NJ",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-      "score": null,
-      "winner": false
      },
      "home": {
       "id": "13",
       "abbr": "NYR",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nyr.png",
-      "score": null,
+      "score": 2,
       "winner": false
      }
     },
@@ -137,6 +117,26 @@
       "id": "11",
       "abbr": "NJ",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
+      "score": null,
+      "winner": false
+     }
+    },
+    {
+     "id": "401892909",
+     "date": "2026-12-12T18:00Z",
+     "state": "pre",
+     "detail": "12/12 - 1:00 PM EST",
+     "away": {
+      "id": "11",
+      "abbr": "NJ",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
+      "score": null,
+      "winner": false
+     },
+     "home": {
+      "id": "1",
+      "abbr": "BOS",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
       "score": null,
       "winner": false
      }
