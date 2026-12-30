@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:03:57+00:00",
+ "updated": "2026-12-30T17:55:09+00:00",
  "teams": [
   {
    "key": "KC",
@@ -77,48 +77,28 @@
    "id": "11",
    "name": "Devils",
    "full": "New Jersey Devils",
-   "record": "27-13-0",
+   "record": "27-14-0",
    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
    "color": "#c8102e",
    "games": [
     {
-     "id": "401893009",
-     "date": "2026-12-28T00:00Z",
+     "id": "401893027",
+     "date": "2026-12-30T02:00Z",
      "state": "post",
      "detail": "Final",
      "away": {
-      "id": "1",
-      "abbr": "BOS",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/bos.png",
-      "score": 4,
-      "winner": true
-     },
-     "home": {
       "id": "11",
       "abbr": "NJ",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-      "score": 1,
-      "winner": false
-     }
-    },
-    {
-     "id": "401893027",
-     "date": "2026-12-30T02:00Z",
-     "state": "pre",
-     "detail": "12/29 - 9:00 PM EST",
-     "away": {
-      "id": "11",
-      "abbr": "NJ",
-      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
-      "score": null,
+      "score": 2,
       "winner": false
      },
      "home": {
       "id": "129764",
       "abbr": "UTA",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/uta.png",
-      "score": null,
-      "winner": false
+      "score": 5,
+      "winner": true
      }
     },
     {
@@ -137,6 +117,26 @@
       "id": "25",
       "abbr": "ANA",
       "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/ana.png",
+      "score": null,
+      "winner": false
+     }
+    },
+    {
+     "id": "401893057",
+     "date": "2027-01-03T02:00Z",
+     "state": "pre",
+     "detail": "1/2 - 9:00 PM EST",
+     "away": {
+      "id": "11",
+      "abbr": "NJ",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/nj.png",
+      "score": null,
+      "winner": false
+     },
+     "home": {
+      "id": "8",
+      "abbr": "LA",
+      "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/la.png",
       "score": null,
       "winner": false
      }
